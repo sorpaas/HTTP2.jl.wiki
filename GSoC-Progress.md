@@ -19,3 +19,9 @@ _May 29, 2016 to July 4, 2016_
 The stream and connection management according to the specification is finished. To make things simple from the beginning, instead of modifying `Requests.jl` and `HTTPServer.jl`, the functionality is directly added to this library. Now `HTTP2.jl` can serve simple HTTP2 requests and responses. See README and the `test` sub-directory for usage examples.
 
 Travis testing is removed for `HTTP2.jl`, and a Hydra testing framework is planned, because the testing requires various libraries (like `nghttp2`) that is not available easily on Travis.
+
+## Week #3
+
+_July 5, 2016 to July 11, 2016_
+
+Sick. :(
