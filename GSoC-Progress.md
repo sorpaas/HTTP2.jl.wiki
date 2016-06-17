@@ -14,7 +14,7 @@ HTTP/2 Frame encoder and decoder is finished. Codes can be seen at https://githu
 
 ## Week #2
 
-_May 29, 2016 to July 4, 2016_
+_May 29, 2016 to June 4, 2016_
 
 The stream and connection management according to the specification is finished. To make things simple from the beginning, instead of modifying `Requests.jl` and `HTTPServer.jl`, the functionality is directly added to this library. Now `HTTP2.jl` can serve simple HTTP2 requests and responses. See README and the `test` sub-directory for usage examples.
 
@@ -22,6 +22,13 @@ Travis testing is removed for `HTTP2.jl`, and a Hydra testing framework is plann
 
 ## Week #3
 
-_July 5, 2016 to July 11, 2016_
+_June 5, 2016 to June 11, 2016_
 
 Sick. :(
+
+## Week #4
+
+_June 12, 2016 to June 18, 2016_
+
+* A new design of the session interface is exposed. Now the library handles processing in several @async tasks. This significantly simplify working with this library. After creating the connection, one only need to use two methods `put_act!` and `take_evt!` (note that those two functions are blocking, so you may need to do it in another @async task) to put actions to perform and to take events from the connection (for sending and receiving headers, data, and push promises).
+* A forked WIP [HttpServer.jl](https://github.com/sorpaas/HttpServer.jl/blob/master/src/HttpServer.jl#L274). The handler can handle a single response `Response` or a tuple of the main response and push promises `Tuple{Response, Vector{Tuple{Request, Response}]}`. I realized that I don't actually need to modify Mux.jl (at least for now) to make it handle push promises.
