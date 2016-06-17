@@ -1,0 +1,1 @@
+HTTP2.jl use channels for handling requests and responses. Below is a draft documentation.
