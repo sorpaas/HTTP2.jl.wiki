@@ -34,3 +34,9 @@ _June 12, 2016 to June 18, 2016_
 * A proper handling function for stream states. It now resides in a big clean maintainable function in `Session/states.jl`.
 * Decoupled `TCPSocket` with other parts of the code. A simple modification would allow the library to handle byte streams from other than IO buffer, thanks to the new session interface and Julia channels.
 * A forked WIP [HttpServer.jl](https://github.com/sorpaas/HttpServer.jl/blob/master/src/HttpServer.jl#L274). The handler can handle a single response `Response` or a tuple of the main response and push promises `Tuple{Response, Vector{Tuple{Request, Response}]}`. I realized that I don't actually need to modify Mux.jl (at least for now) to make it handle push promises.
+
+## Week #5
+
+_June 19, 2016 to June 25, 2016_
+
+JuliaCon 2016 :)
