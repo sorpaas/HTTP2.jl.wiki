@@ -40,3 +40,9 @@ _June 12, 2016 to June 18, 2016_
 _June 19, 2016 to June 25, 2016_
 
 JuliaCon 2016 :)
+
+## Week #6
+
+_June 26, 2016 to July 2, 2016_
+
+* A push promise URL extracting library for HTML files [PromiseExtractor.jl](https://github.com/sorpaas/PromiseExtractor.jl)
