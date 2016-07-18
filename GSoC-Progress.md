@@ -46,3 +46,16 @@ JuliaCon 2016 :)
 _June 26, 2016 to July 2, 2016_
 
 * A push promise URL extracting library for HTML files [PromiseExtractor.jl](https://github.com/sorpaas/PromiseExtractor.jl)
+
+## Week #7
+
+_July 3, 2016 to July 9, 2016_
+
+Exam week, unfortunately. :(
+
+## Week #8
+
+_July 10, 2016 to July 16, 2016_
+
+* Tried to create a FFI for [Rustls](https://github.com/ctz/rustls), but failed.
+* Start to work on proper testing using [the official test suite](https://github.com/http2/http2-test).
