@@ -59,3 +59,19 @@ _July 10, 2016 to July 16, 2016_
 
 * Tried to create a FFI for [Rustls](https://github.com/ctz/rustls), but failed.
 * Start to work on proper testing using [the official test suite](https://github.com/http2/http2-test).
+
+## Week #9
+
+_July 17, 2016 to July 23, 2016_
+
+Those are marked finished:
+
+* [Requests.jl](https://github.com/sorpaas/Requests.jl): HTTP/2 support with HTTP/1.1 upgrade protocol.
+* [HttpServer.jl](https://github.com/sorpaas/HttpServer.jl): Re-integrated HTTP/2 support to keep the original structure.
+* [HPack.jl](https://github.com/sorpaas/HPack.jl): HttpCommon integration and bug fixes.
+* [HTTP2.jl](https://github.com/sorpaas/HTTP2.jl): HttpCommon integration, and remove http2-test (see below for details).
+
+I'll create pull requests to Requests.jl and HttpServer.jl after finish tests for HTTP2.jl. Also there are some potential roadblocks:
+
+* Tests for HTTP2.jl: I figured out that http2-test only test edge cases, and integration with a Node project is not easy to get right. So I'll probably need to recreate all tests in Julia. This will be the main focus for next week.
+* TLS-ALPN: For proper HTTPS support, the TLS-ALPN extension is needed. However, the current TLS libraries in Julia (both GnuTLS.jl and MbedTLS.jl) lack TLS-ALPN interfaces. It seems that MbedTLS also lacks documentations and examples for its ALPN implementation. I'll try to get this done around next week or the week after.
