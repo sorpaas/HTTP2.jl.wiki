@@ -75,3 +75,12 @@ I'll create pull requests to Requests.jl and HttpServer.jl after finish tests fo
 
 * Tests for HTTP2.jl: I figured out that http2-test only test edge cases, and integration with a Node project is not easy to get right. So I'll probably need to recreate all tests in Julia. This will be the main focus for next week.
 * TLS-ALPN: For proper HTTPS support, the TLS-ALPN extension is needed. However, the current TLS libraries in Julia (both GnuTLS.jl and MbedTLS.jl) lack TLS-ALPN interfaces. It seems that MbedTLS also lacks documentations and examples for its ALPN implementation. I'll try to get this done around next week or the week after.
+
+# Week #10, #11
+
+_July 24, 2016 to August 7, 2016_
+
+* ALPN support [pull request](https://github.com/JuliaWeb/MbedTLS.jl/pull/57).
+* Requests.jl [pull request](https://github.com/JuliaWeb/Requests.jl/pull/133).
+* HttpServer.jl [pull request](https://github.com/JuliaWeb/HttpServer.jl/pull/99).
+* More testing for HPack.jl and HTTP2.jl.
