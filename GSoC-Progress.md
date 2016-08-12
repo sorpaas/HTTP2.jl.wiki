@@ -84,3 +84,10 @@ _July 24, 2016 to August 7, 2016_
 * Requests.jl [pull request](https://github.com/JuliaWeb/Requests.jl/pull/133).
 * HttpServer.jl [pull request](https://github.com/JuliaWeb/HttpServer.jl/pull/99).
 * More testing for HPack.jl and HTTP2.jl.
+
+## Week #12
+
+_August 8, 2016 to August 13, 2016_
+
+* Documentation and README fixing.
+* Remove WIP for pull requests.
